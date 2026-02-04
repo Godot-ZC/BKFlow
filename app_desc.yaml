@@ -20,7 +20,7 @@ modules:
   default:
     is_default: True
     language: Python
-    source_dir: ./src
+    source_dir: ./
     services:
       - name: mysql
       - name: rabbitmq
@@ -84,7 +84,7 @@ modules:
   default-engine:
     is_default: False
     language: Python
-    source_dir: ./src
+    source_dir: ./
     scripts:
       pre_release_hook: bin/pre_release.sh
     services:
